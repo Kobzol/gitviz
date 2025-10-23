@@ -1,0 +1,16 @@
+[project]
+name = "gitviz"
+version = "0.1.0"
+description = "Visualization of git repos"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gitpython>=3.1.45",
+    "nelsie>=0.20.2",
+    "pillow>=11.3.0",
+    "pygame>=2.6.1",
+    "pygraphviz>=1.14",
+    "pysdl2>=0.9.17",
+    "seaborn>=0.13.2",
+    "watchdog>=6.0.0",
+]
