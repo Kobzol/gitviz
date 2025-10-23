@@ -6,6 +6,10 @@ This repository contains a simple script for visualizing tiny git repositories. 
 $ uv run gitviz.py <path-to-repo>
 ```
 
+Example output:
+
+![Visualization of a simple repo](./img/example.png)
+
 I would advise you not to use this on non-trivial repos :) It will either crash or produce weird results.
 
 ## License
